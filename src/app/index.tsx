@@ -4,8 +4,8 @@ import { Text, View, StyleSheet } from "react-native";
 
 export default function Index() {
   return (
-    <View style={styles.container}>
-      <Text>Dexter Sigue</Text>
+    <View style={styles.container} className="bg-blue-300" >
+      <Text className="text-red-500 text-3xl">Dexter Sigue</Text>
       <Image 
       source={require("../../assets/images/icon.png")} 
       style={{ width: 200, height: 200, borderRadius: 20}}
